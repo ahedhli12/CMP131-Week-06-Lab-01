@@ -477,22 +477,17 @@ When `mobile_phone_bill.py` runs, it must:
 
 # Required Organization
 
-Organize the assignment as follows:
+Keep the following files in the repository root:
 
-* `Week-06`
-
-  * `Lab-01`
-
-    * `CMP131-Week-06-Lab-0.md1.md`
-    * `AI-Use-Report.md`
-    * `src`
-
-      * `software_discount.py`
-      * `mobile_phone_bill.py`
+* `CMP131-Week-06-Lab-01.md`
+* `AI-Use-Policy.md`
+* `AI-Use-Report.md`
+* `software_discount.py`
+* `mobile_phone_bill.py`
 
 # Submission Requirements
 
-Submit or push the complete `Lab-01` folder.
+Commit and push the files below to the repository you created in your own GitHub account. Submit your public repository link in Blackboard Ultra as directed.
 
 The submission must include:
 
